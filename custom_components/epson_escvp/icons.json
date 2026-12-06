@@ -1,0 +1,8 @@
+{
+  "services": {
+    "recall_lens_memory": {"service": "mdi:camera-iris"},
+    "save_lens_memory": {"service": "mdi:content-save"},
+    "learn_lens_positions": {"service": "mdi:school"},
+    "send_command": {"service": "mdi:console"}
+  }
+}

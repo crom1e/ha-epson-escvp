@@ -1,0 +1,60 @@
+recall_lens_memory:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: epson_escvp
+    slot:
+      selector:
+        number:
+          min: 1
+          max: 10
+          mode: box
+    alias:
+      selector:
+        text:
+save_lens_memory:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: epson_escvp
+    slot:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 10
+          mode: box
+    confirm:
+      required: true
+      default: false
+      selector:
+        boolean:
+learn_lens_positions:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: epson_escvp
+send_command:
+  fields:
+    device_id:
+      required: true
+      selector:
+        device:
+          integration: epson_escvp
+    command:
+      required: true
+      selector:
+        text:
+    timeout:
+      default: 10
+      selector:
+        number:
+          min: 1
+          max: 120
+          unit_of_measurement: s

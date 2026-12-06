@@ -1,0 +1,295 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Epson ESC/VP.net",
+        "data": {
+          "host": "Vert",
+          "port": "Port",
+          "password": "Passord (valgfritt)"
+        }
+      },
+      "reconfigure": {
+        "title": "Konfigurer projektor på nytt",
+        "data": {
+          "host": "Vert",
+          "port": "Port",
+          "password": "Passord (valgfritt)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan ikke koble til. Aktiver nettverkskontroll på projektoren.",
+      "invalid_auth": "Passord kreves eller er feil."
+    },
+    "abort": {
+      "already_configured": "Enheten er allerede konfigurert",
+      "reconfigure_successful": "Rekonfigurering vellykket",
+      "unique_id_mismatch": "Dette er en annen projektor."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Linseminner",
+        "description": "Gi navn til linseminnene du bruker. Tomme minner skjules.",
+        "data": {
+          "slot_1": "Alias for minne 1",
+          "slot_2": "Alias for minne 2",
+          "slot_3": "Alias for minne 3",
+          "slot_4": "Alias for minne 4",
+          "slot_5": "Alias for minne 5",
+          "slot_6": "Alias for minne 6",
+          "slot_7": "Alias for minne 7",
+          "slot_8": "Alias for minne 8",
+          "slot_9": "Alias for minne 9",
+          "slot_10": "Alias for minne 10",
+          "tolerance": "Treff-toleranse",
+          "scan_interval": "Skanneintervall (s)",
+          "probe_slots": "Prøv minner nå (linsen beveger seg)"
+        }
+      }
+    },
+    "error": {
+      "duplicate_alias": "Alias må være unike.",
+      "probe_failed": "Prøving feilet. Projektoren må være på."
+    }
+  },
+  "entity": {
+    "select": {
+      "lens_memory": {
+        "name": "Linseminne"
+      },
+      "source": {
+        "name": "Kilde"
+      },
+      "aspect": {
+        "name": "Bildeformat"
+      },
+      "color_mode": {
+        "name": "Fargemodus"
+      },
+      "gamma": {
+        "name": "Gamma"
+      },
+      "frame_interpolation": {
+        "name": "Bildeinterpolasjon"
+      },
+      "image_preset": {
+        "name": "Bildeforhåndsinnstilling"
+      },
+      "dynamic_range": {
+        "name": "Dynamisk område"
+      },
+      "overscan": {
+        "name": "Overscan"
+      },
+      "light_output": {
+        "name": "Lysutgang"
+      },
+      "auto_iris": {
+        "name": "Autoiris"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Lysstyrke"
+      },
+      "contrast": {
+        "name": "Kontrast"
+      },
+      "sharpness": {
+        "name": "Skarphet"
+      },
+      "color_saturation": {
+        "name": "Fargemetning"
+      },
+      "tint": {
+        "name": "Fargetone"
+      },
+      "color_temperature": {
+        "name": "Fargetemperatur"
+      }
+    },
+    "switch": {
+      "av_mute": {
+        "name": "A/V-demping"
+      },
+      "freeze": {
+        "name": "Frys bilde"
+      },
+      "four_k_enhancement": {
+        "name": "4K-forbedring"
+      }
+    },
+    "button": {
+      "lens_memory_slot": {
+        "name": "Linseminne {alias}"
+      },
+      "rediscover": {
+        "name": "Oppdag funksjoner på nytt"
+      },
+      "lens_zoom_plus": {
+        "name": "Linse zoom +"
+      },
+      "lens_zoom_minus": {
+        "name": "Linse zoom -"
+      },
+      "lens_focus_plus": {
+        "name": "Linse fokus +"
+      },
+      "lens_focus_minus": {
+        "name": "Linse fokus -"
+      },
+      "lens_shift_v_plus": {
+        "name": "Linse vertikalt skift +"
+      },
+      "lens_shift_v_minus": {
+        "name": "Linse vertikalt skift -"
+      },
+      "lens_shift_h_plus": {
+        "name": "Linse horisontalt skift +"
+      },
+      "lens_shift_h_minus": {
+        "name": "Linse horisontalt skift -"
+      }
+    },
+    "sensor": {
+      "power_state": {
+        "name": "Strømstatus",
+        "state": {
+          "standby": "Standby",
+          "on": "På",
+          "warming_up": "Varmer opp",
+          "cooling_down": "Kjøler ned",
+          "standby_network_off": "Standby (nettverk av)",
+          "abnormal_standby": "Unormal standby"
+        }
+      },
+      "lamp_hours": {
+        "name": "Lampetimer"
+      },
+      "lens_zoom": {
+        "name": "Linse zoom"
+      },
+      "lens_focus": {
+        "name": "Linse fokus"
+      },
+      "lens_shift_v": {
+        "name": "Linse vertikalt skift"
+      },
+      "lens_shift_h": {
+        "name": "Linse horisontalt skift"
+      },
+      "signal": {
+        "name": "Signal"
+      },
+      "error": {
+        "name": "Feil"
+      }
+    },
+    "remote": {
+      "remote": {
+        "name": "Fjernkontroll"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "Kunne ikke kommunisere med projektoren."
+    },
+    "command_rejected": {
+      "message": "Projektoren avviste kommandoen (ikke tilgjengelig i denne tilstanden)."
+    },
+    "lens_moving": {
+      "message": "Linsen beveger seg allerede."
+    },
+    "not_powered_on": {
+      "message": "Projektoren må være på."
+    },
+    "invalid_slot": {
+      "message": "Minne må være mellom 1 og 10."
+    },
+    "slot_empty": {
+      "message": "Linseminne {slot} er tomt."
+    },
+    "unknown_alias": {
+      "message": "Ukjent alias for linseminne."
+    },
+    "slot_or_alias": {
+      "message": "Oppgi enten minne eller alias."
+    },
+    "confirm_required": {
+      "message": "Sett confirm til true for å overskrive linseminnet."
+    },
+    "device_not_found": {
+      "message": "Enheten er ikke en lastet Epson ESC/VP.net-projektor."
+    }
+  },
+  "services": {
+    "recall_lens_memory": {
+      "name": "Hent linseminne",
+      "description": "Hent et linseminne via nummer eller alias.",
+      "fields": {
+        "device_id": {
+          "name": "Enhet",
+          "description": "Projektoren."
+        },
+        "slot": {
+          "name": "Minne",
+          "description": "Minne 1-10."
+        },
+        "alias": {
+          "name": "Alias",
+          "description": "Navn på minnet."
+        }
+      }
+    },
+    "save_lens_memory": {
+      "name": "Lagre linseminne",
+      "description": "Lagre gjeldende linseposisjon i et minne (overskriver).",
+      "fields": {
+        "device_id": {
+          "name": "Enhet",
+          "description": "Projektoren."
+        },
+        "slot": {
+          "name": "Minne",
+          "description": "Minne 1-10."
+        },
+        "confirm": {
+          "name": "Bekreft",
+          "description": "Må være true."
+        }
+      }
+    },
+    "learn_lens_positions": {
+      "name": "Lær linseposisjoner",
+      "description": "Hent hvert navngitt minne én gang for å lære posisjonen. Linsen beveger seg.",
+      "fields": {
+        "device_id": {
+          "name": "Enhet",
+          "description": "Projektoren."
+        }
+      }
+    },
+    "send_command": {
+      "name": "Send kommando",
+      "description": "Send en rå ESC/VP21-kommando (kun admin).",
+      "fields": {
+        "device_id": {
+          "name": "Enhet",
+          "description": "Projektoren."
+        },
+        "command": {
+          "name": "Kommando",
+          "description": "Uten avsluttende CR."
+        },
+        "timeout": {
+          "name": "Tidsavbrudd",
+          "description": "Sekunder."
+        }
+      }
+    }
+  }
+}

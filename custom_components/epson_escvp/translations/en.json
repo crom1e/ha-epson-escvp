@@ -1,0 +1,295 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Epson ESC/VP.net",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "password": "Password (optional)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure projector",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "password": "Password (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect. Enable network control on the projector.",
+      "invalid_auth": "Password required or wrong."
+    },
+    "abort": {
+      "already_configured": "Device is already configured",
+      "reconfigure_successful": "Reconfiguration successful",
+      "unique_id_mismatch": "This is a different projector."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Lens memories",
+        "description": "Name the lens memory slots you use. Empty slots are hidden.",
+        "data": {
+          "slot_1": "Slot 1 alias",
+          "slot_2": "Slot 2 alias",
+          "slot_3": "Slot 3 alias",
+          "slot_4": "Slot 4 alias",
+          "slot_5": "Slot 5 alias",
+          "slot_6": "Slot 6 alias",
+          "slot_7": "Slot 7 alias",
+          "slot_8": "Slot 8 alias",
+          "slot_9": "Slot 9 alias",
+          "slot_10": "Slot 10 alias",
+          "tolerance": "Match tolerance",
+          "scan_interval": "Scan interval (s)",
+          "probe_slots": "Probe slots now (lens will move)"
+        }
+      }
+    },
+    "error": {
+      "duplicate_alias": "Aliases must be unique.",
+      "probe_failed": "Probing failed. The projector must be on."
+    }
+  },
+  "entity": {
+    "select": {
+      "lens_memory": {
+        "name": "Lens memory"
+      },
+      "source": {
+        "name": "Source"
+      },
+      "aspect": {
+        "name": "Aspect"
+      },
+      "color_mode": {
+        "name": "Color mode"
+      },
+      "gamma": {
+        "name": "Gamma"
+      },
+      "frame_interpolation": {
+        "name": "Frame interpolation"
+      },
+      "image_preset": {
+        "name": "Image preset"
+      },
+      "dynamic_range": {
+        "name": "Dynamic range"
+      },
+      "overscan": {
+        "name": "Overscan"
+      },
+      "light_output": {
+        "name": "Light output"
+      },
+      "auto_iris": {
+        "name": "Auto iris"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Brightness"
+      },
+      "contrast": {
+        "name": "Contrast"
+      },
+      "sharpness": {
+        "name": "Sharpness"
+      },
+      "color_saturation": {
+        "name": "Color saturation"
+      },
+      "tint": {
+        "name": "Tint"
+      },
+      "color_temperature": {
+        "name": "Color temperature"
+      }
+    },
+    "switch": {
+      "av_mute": {
+        "name": "A/V mute"
+      },
+      "freeze": {
+        "name": "Freeze"
+      },
+      "four_k_enhancement": {
+        "name": "4K enhancement"
+      }
+    },
+    "button": {
+      "lens_memory_slot": {
+        "name": "Lens memory {alias}"
+      },
+      "rediscover": {
+        "name": "Rediscover capabilities"
+      },
+      "lens_zoom_plus": {
+        "name": "Lens zoom +"
+      },
+      "lens_zoom_minus": {
+        "name": "Lens zoom -"
+      },
+      "lens_focus_plus": {
+        "name": "Lens focus +"
+      },
+      "lens_focus_minus": {
+        "name": "Lens focus -"
+      },
+      "lens_shift_v_plus": {
+        "name": "Lens vertical shift +"
+      },
+      "lens_shift_v_minus": {
+        "name": "Lens vertical shift -"
+      },
+      "lens_shift_h_plus": {
+        "name": "Lens horizontal shift +"
+      },
+      "lens_shift_h_minus": {
+        "name": "Lens horizontal shift -"
+      }
+    },
+    "sensor": {
+      "power_state": {
+        "name": "Power state",
+        "state": {
+          "standby": "Standby",
+          "on": "On",
+          "warming_up": "Warming up",
+          "cooling_down": "Cooling down",
+          "standby_network_off": "Standby (network off)",
+          "abnormal_standby": "Abnormal standby"
+        }
+      },
+      "lamp_hours": {
+        "name": "Lamp hours"
+      },
+      "lens_zoom": {
+        "name": "Lens zoom"
+      },
+      "lens_focus": {
+        "name": "Lens focus"
+      },
+      "lens_shift_v": {
+        "name": "Lens vertical shift"
+      },
+      "lens_shift_h": {
+        "name": "Lens horizontal shift"
+      },
+      "signal": {
+        "name": "Signal"
+      },
+      "error": {
+        "name": "Error"
+      }
+    },
+    "remote": {
+      "remote": {
+        "name": "Remote"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "Could not communicate with the projector."
+    },
+    "command_rejected": {
+      "message": "The projector rejected the command (not available in the current state)."
+    },
+    "lens_moving": {
+      "message": "The lens is already moving."
+    },
+    "not_powered_on": {
+      "message": "The projector must be on."
+    },
+    "invalid_slot": {
+      "message": "Slot must be between 1 and 10."
+    },
+    "slot_empty": {
+      "message": "Lens memory slot {slot} is empty."
+    },
+    "unknown_alias": {
+      "message": "Unknown lens memory alias."
+    },
+    "slot_or_alias": {
+      "message": "Provide either a slot or an alias."
+    },
+    "confirm_required": {
+      "message": "Set confirm to true to overwrite the projector's lens memory."
+    },
+    "device_not_found": {
+      "message": "Device is not a loaded Epson ESC/VP.net projector."
+    }
+  },
+  "services": {
+    "recall_lens_memory": {
+      "name": "Recall lens memory",
+      "description": "Recall a lens memory by slot or alias.",
+      "fields": {
+        "device_id": {
+          "name": "Device",
+          "description": "The projector."
+        },
+        "slot": {
+          "name": "Slot",
+          "description": "Slot 1-10."
+        },
+        "alias": {
+          "name": "Alias",
+          "description": "Name of the memory."
+        }
+      }
+    },
+    "save_lens_memory": {
+      "name": "Save lens memory",
+      "description": "Store the current lens position in a slot (overwrites).",
+      "fields": {
+        "device_id": {
+          "name": "Device",
+          "description": "The projector."
+        },
+        "slot": {
+          "name": "Slot",
+          "description": "Slot 1-10."
+        },
+        "confirm": {
+          "name": "Confirm",
+          "description": "Must be true."
+        }
+      }
+    },
+    "learn_lens_positions": {
+      "name": "Learn lens positions",
+      "description": "Recall every named slot once to learn its position. The lens will move.",
+      "fields": {
+        "device_id": {
+          "name": "Device",
+          "description": "The projector."
+        }
+      }
+    },
+    "send_command": {
+      "name": "Send command",
+      "description": "Send a raw ESC/VP21 command (admin only).",
+      "fields": {
+        "device_id": {
+          "name": "Device",
+          "description": "The projector."
+        },
+        "command": {
+          "name": "Command",
+          "description": "Without trailing CR."
+        },
+        "timeout": {
+          "name": "Timeout",
+          "description": "Seconds."
+        }
+      }
+    }
+  }
+}
