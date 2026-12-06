@@ -77,10 +77,10 @@ async def test_reconfigure(hass: HomeAssistant, entry: MockConfigEntry, projecto
     r = await hass.config_entries.flow.async_configure(r["flow_id"], {"host": "127.0.0.1", "port": 1, "password": ""})
     assert r["errors"] == {"base": "cannot_connect"}
     r = await hass.config_entries.flow.async_configure(
-        r["flow_id"], {"host": "localhost", "port": projector.port, "password": ""}
+        r["flow_id"], {"host": "127.0.0.1", "port": projector.port, "password": ""}
     )
     assert r["reason"] == "reconfigure_successful"
-    assert entry.data["host"] == "localhost"
+    assert entry.data["host"] == "127.0.0.1"
 
 
 # ---- options flow --------------------------------------------------------
@@ -167,7 +167,7 @@ async def test_slot_buttons(hass: HomeAssistant, entry: MockConfigEntry, project
 
 # ---- services ------------------------------------------------------------
 def _device_id(hass: HomeAssistant, entry_id: str) -> str:
-    return dr.async_get(hass).async_get_device_by_identifier((DOMAIN, "TESTSERIAL"), entry_id).id
+    return dr.async_entries_for_config_entry(dr.async_get(hass), entry_id)[0].id
 
 
 async def test_services(hass: HomeAssistant, entry: MockConfigEntry, projector: FakeProjector) -> None:
