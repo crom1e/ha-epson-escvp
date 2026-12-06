@@ -25,7 +25,7 @@ Configure → *Lens memories*: name the slots (1–10) you use. Empty slots are 
 * `select.<device>_lens_memory` recalls a slot (blocks ~13–18 s while the lens moves) and shows the active one.
   The projector can't report the active slot, so positions are **learned** after each recall and matched
   (within the configured tolerance) against live zoom/focus/shift values. No match → `unknown`.
-* One `button` per named slot.
+* One `button` per named slot, **disabled by default** (the select already does the same). Enable them in the entity settings if you want a row of buttons or to use them in automations.
 * Services: `epson_escvp.recall_lens_memory`, `save_lens_memory` (overwrites, needs `confirm: true`),
   `learn_lens_positions`, and admin-only `send_command` (raw command, returns `{"reply": ...}`).
 

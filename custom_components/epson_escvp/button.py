@@ -30,7 +30,9 @@ async def async_setup_entry(
 
 
 class LensMemoryButton(EpsonEntity, ButtonEntity):
-    """Recall one named lens slot."""
+    """Recall one named lens slot (disabled by default; the lens memory select covers it)."""
+
+    _attr_entity_registry_enabled_default = False
 
     def __init__(self, coordinator: EpsonCoordinator, slot: int, alias: str) -> None:
         super().__init__(coordinator, "lens_memory_slot", f"lens_memory_{slot}")

@@ -155,10 +155,13 @@ async def test_recall_errors(hass: HomeAssistant, entry: MockConfigEntry, projec
 
 async def test_slot_buttons(hass: HomeAssistant, entry: MockConfigEntry, projector: FakeProjector) -> None:
     await _setup(hass, entry)
-    assert hass.states.get("button.epson_testserial_lens_memory_scope") is not None
-    await hass.services.async_call(
-        "button", "press", {"entity_id": "button.epson_testserial_lens_memory_scope"}, blocking=True
-    )
+    reg = er.async_get(hass)
+    button = reg.async_get("button.epson_testserial_lens_memory_scope")
+    assert button is not None and button.disabled_by is er.RegistryEntryDisabler.INTEGRATION
+    reg.async_update_entity(button.entity_id, disabled_by=None)
+    await hass.config_entries.async_reload(entry.entry_id)
+    await hass.async_block_till_done()
+    await hass.services.async_call("button", "press", {"entity_id": button.entity_id}, blocking=True)
     assert "POPLP 01" in projector.log
 
 
